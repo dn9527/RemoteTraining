@@ -1,0 +1,18 @@
+[package]
+name = "vast-training-data"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "build-training-data"
+path = "scripts/build_training_data.rs"
+
+[dependencies]
+clap = { version = "4.4", features = ["derive"] }
+flate2 = "1.0"
+rayon = "1.8"
+serde_json = "1.0"
+
+[profile.release]
+opt-level = 3
+lto = true

@@ -1,0 +1,10 @@
+data_builder/target/
+logs/
+models/
+*.pyc
+__pycache__/
+.env
+*.pem
+.claude/
+docs/
+*.md
